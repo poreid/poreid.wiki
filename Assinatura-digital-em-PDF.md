@@ -1,5 +1,3 @@
-# Assinatura digital em PDF #
-
 Exemplo baseado no encontrado em [stackoverflow](http://stackoverflow.com/questions/22178665/signing-a-pdf-with-an-eid-using-pkcs11-and-itext/22238404#22238404)
 ```
 package exemplo;
@@ -88,7 +86,8 @@ public class App {
         App exemplo = new App();
 
         exemplo.createPdf(System.getProperty("user.home") + fileSeparator + "exemplo.pdf");
-        exemplo.signPdf(System.getProperty("user.home") + fileSeparator + "exemplo.pdf", System.getProperty("user.home") + fileSeparator + "exemplo.assinado.pdf");
+        exemplo.signPdf(System.getProperty("user.home") + fileSeparator + "exemplo.pdf",
+            System.getProperty("user.home") + fileSeparator + "exemplo.assinado.pdf");
     }
 }
 ```
